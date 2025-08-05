@@ -1,0 +1,20 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Compilation and build artifacts
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables
+**/.env
+**/.env.local
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Operating System files
+.DS_Store
+Thumbs.db
